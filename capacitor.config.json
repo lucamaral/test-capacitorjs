@@ -1,0 +1,15 @@
+{
+  "appId": "br.com.handit",
+  "appName": "test-capacitorjs",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#0078D4",
+      "showSpinner": false
+    }
+  }
+}
